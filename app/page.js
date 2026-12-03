@@ -693,19 +693,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Office hours */}
-              <div style={{ background: '#fff', padding: '30px 34px', border: '1px solid #e2e8f0', boxShadow: '0 8px 25px rgba(18,42,75,.045)' }}>
-                <h3 style={{ ...hf, fontSize: '25px', color: C.navy, margin: '0 0 24px' }}>{x.contact.hours}</h3>
-                <div style={{ marginBottom: '17px' }}>
-                  <strong style={{ ...bf, color: '#bd922c', fontSize: '14px' }}>{x.contact.mf}</strong>
-                  <p style={{ ...bf, margin: '2px 0 0', color: C.navy, fontSize: '15px' }}>8:00 am – 5:00 pm WIB</p>
-                </div>
-                <div style={{ marginBottom: '17px' }}>
-                  <strong style={{ ...bf, color: '#bd922c', fontSize: '14px' }}>{x.contact.sat}</strong>
-                  <p style={{ ...bf, margin: '2px 0 0', color: C.navy, fontSize: '15px' }}>9:00 am – 12:00 noon WIB</p>
-                </div>
-                <p style={{ ...bf, marginTop: '23px', color: '#8b97a8', fontWeight: 700, fontSize: '13px' }}>{x.contact.closed}</p>
-              </div>
             </div>
 
             {/* Right: form */}
